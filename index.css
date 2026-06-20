@@ -1,0 +1,100 @@
+
+body{
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #1A1A2E; /* Koyu mavi arka plan rengi */
+
+}
+.main-table {
+    width: 500px;
+    background-color: #2F3A55; /* Lacivert tonu tam burada */
+    margin: 0 auto; /* Tabloyu ortalar */
+    border-collapse: collapse;
+}
+
+.title-primary {
+    color: lightgray;
+    font-size: 48px;
+    font-family: Broadway, sans-serif;
+    padding: 15px; /* Yazının etrafı nefes alsın, renk belli olsun diye */
+    text-align: center; /* Yazıyı ortalar */
+}
+
+/* İkinci Tablo (Alt Kısım) */
+.sub-table {
+    width: 200px;
+    background-color: #E7E2DE; 
+    margin: 0 auto; 
+    border-collapse: collapse;
+}
+
+.title-secondary {
+    color: slategray;
+    font-size: 40px;
+    font-family: Impact, sans-serif;
+    padding: 15px;
+    text-align: center; 
+}
+
+
+.p {
+ text-align: center;
+  font-size: 36px;
+    margin-top: 15px;
+    color:aliceblue;
+}
+
+.p2 {
+ text-align: center;
+  font-size: 36px;
+    margin-top: 80px;
+    color:aliceblue;
+}
+
+.p3 {
+ text-align: left;
+  font-size: 36px;
+    margin-top: 50px;
+    color:aliceblue;
+}
+.profile-img {
+    float: right;
+    display: block;
+    height: 150px; 
+    width: auto; 
+    margin: 100px; 
+}
+
+.button1 {
+    display: inline-block;
+    width: 200px;
+    height: 100px;
+    margin: 20px auto; 
+    background-color: #368694; 
+    color: white; 
+    font-size: 36px; 
+    text-align: center; 
+    line-height: 100px; 
+    border-radius: 5px; 
+    text-decoration:none; 
+}
+
+.button2 {
+    display: inline-block;
+    width: 200px;
+    height: 100px;
+    margin: 20px auto; 
+    background-color: #368694; 
+    color: white; 
+    font-size: 36px; 
+    text-align: center; 
+    line-height: 100px; 
+    border-radius: 5px; 
+    text-decoration:none; 
+}
+
+.button-container {
+    text-align: center; 
+    margin-top: 50px; 
+}
